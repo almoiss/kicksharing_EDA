@@ -27,6 +27,6 @@
 Для повышения вовлечённости рекомендуется внедрить **персонализированные бонусы** и **геймификацию**, а не общие скидки.
 
 ## Инструменты
-`Python` · `Pandas` · `Seaborn` · `Plotly` · `Statsmodels` · `Jupyter Notebook`
+`Python` `Pandas` `Seaborn` `Plotly` `Statsmodels` `Jupyter Notebook`
 
 
